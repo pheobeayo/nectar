@@ -6,7 +6,7 @@ import PoolCard from "@/components/pools/PoolCard";
 import LoadingSpinner from "@/components/Loaders/LoadingSpinner";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 
-const POOLS_PER_PAGE = 9;
+const POOLS_PER_PAGE = 8;
 
 const ACTIVE_STATES = new Set([0, 1, 2, 3]);
 
