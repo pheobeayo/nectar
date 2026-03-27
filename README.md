@@ -336,7 +336,7 @@ nectar-frontend/
 
 ```bash
 # Clone repository
-git clone https://github.com/Nectar-GD/frontend.git
+git clone https://github.com/pheobeayo/nectar.git
 cd frontend
 
 # Install dependencies
@@ -369,8 +369,8 @@ NEXT_PUBLIC_USDC_ADDRESS=0x75faf114eafb1BDbe2F0316DF893fd58CE46AA4d
 NEXT_PUBLIC_AAVE_POOL_ADDRESS=0xBfC91D59fdAA134A4ED45f7B584cAf96D7792Eff
 
 # Network Configuration
-NEXT_PUBLIC_CHAIN_ID=421614
-NEXT_PUBLIC_NETWORK_NAME=Arbitrum Sepolia
+NEXT_PUBLIC_RPC_URL=https://sepolia-rollup.arbitrum.io/rpc
+
 ```
 
 ### Getting Credentials
@@ -720,9 +720,9 @@ A: Protocol fees are extracted from generated yield only, never from principal d
 
 ## Support & Resources
 
-- **Website:** [nectar-arbitrum.vercel.app](https://nectar-arbitrum.vercel.app/)
-- **GitHub:** [github.com/Nectar-GD](https://github.com/Nectar-GD)
-- **Contracts:** [github.com/Nectar-GD/contracts](https://github.com/Nectar-GD/contracts)
+- **Website:** [nectar-protocol.vercel.app](https://nectar-protocol.vercel.app/)
+- **GitHub:** [github.com/pheobeayo/nectar](https://github.com/pheobeayo/nectar)
+- **Contracts:** [github.com/pheobeayo/nectar/contracts](https://github.com/pheobeayo/nectar/contracts)
 - **Arbitrum Sepolia Explorer:** [sepolia.arbiscan.io](https://sepolia.arbiscan.io/)
 
 ---
